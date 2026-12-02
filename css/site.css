@@ -752,3 +752,13 @@ html.js .rv.in{opacity:1;transform:none}
   .case1 .cl{padding:26px 20px}.case1 .cr{padding:28px 22px}
   .cs{padding:24px 20px}
 }
+
+/* 사례 번호 크게 — 12/2 대표 「고객 사례 1, 2, 3처럼 크게」 */
+.cno{display:flex;align-items:center;gap:16px;margin:8px 0 16px}
+.cno span{font-size:clamp(24px,2.6vw,32px);font-weight:900;letter-spacing:-.03em;color:var(--red);white-space:nowrap}
+.cno i{flex:1;height:2px;background:linear-gradient(90deg,var(--red),transparent)}
+.cno.ex{margin-top:56px}
+.cno.ex span{color:var(--ink)}
+.cno.ex i{background:linear-gradient(90deg,var(--ink),transparent);opacity:.25}
+.eno{display:inline-block;font-size:20px;font-weight:900;letter-spacing:-.02em;color:var(--ink)}
+.eno::after{content:"예시";margin-left:8px;vertical-align:middle;font-size:12px;font-weight:800;color:#666;background:var(--soft2);border-radius:999px;padding:3px 9px}
