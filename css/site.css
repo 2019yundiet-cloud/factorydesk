@@ -638,3 +638,31 @@ html.js .rv.in{opacity:1;transform:none}
   .vs td:first-child{width:auto}
   .u-row{grid-template-columns:1.2fr 1.4fr auto}
 }
+
+/* 카톡 대화 시안(서비스 카드 안) — 12/2 대표 「주고받는 카톡 예시를 만들어 넣어」 */
+.kk{width:100%;border-radius:14px 14px 0 0;overflow:hidden;border:1px solid #C9D6E2;border-bottom:0;font-size:12.5px;line-height:1.45}
+.kk .kh{display:flex;justify-content:space-between;align-items:center;background:#A9BDCE;color:#1F2A35;font-weight:700;padding:8px 12px;font-size:12.5px}
+.kk .kh small{font-weight:500;color:#3B4A58}
+.kk .kb{background:#BACEE0;padding:10px 10px 12px;display:grid;gap:7px}
+.km{display:flex;gap:6px;align-items:flex-end;max-width:100%}
+.km .kn{font-size:11px;color:#3B4A58;margin:0 0 2px 2px;display:block}
+.km .kt{font-size:10px;color:#4B5866;white-space:nowrap}
+.km .kbub{background:#fff;color:#191919;border-radius:4px 12px 12px 12px;padding:6px 9px;max-width:100%}
+.km.me{justify-content:flex-end}
+.km.me .kbub{background:#FEE500;border-radius:12px 4px 12px 12px}
+.km .kav{width:24px;height:24px;border-radius:9px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#fff;flex-shrink:0;align-self:flex-start;margin-top:14px}
+.kfile{display:flex;align-items:center;gap:7px;background:#fff;border-radius:10px;padding:6px 9px}
+.km.me .kfile{background:#FFF7B0}
+.kfile i{width:22px;height:26px;border-radius:4px;background:#E0202C;color:#fff;font-style:normal;font-size:8.5px;font-weight:800;display:grid;place-items:center;flex-shrink:0}
+.kfile i.im{background:#5B8DEF}
+.kfile i.bk{background:#14804A}
+.kfile b{font-weight:600;font-size:12px}
+.kfile small{display:block;color:#6B7280;font-size:10.5px}
+.kphoto{width:92px;height:64px;border-radius:10px;background:linear-gradient(135deg,#D6C3A5,#B49A72);position:relative;overflow:hidden}
+.kphoto::after{content:"";position:absolute;left:18px;top:14px;width:56px;height:36px;border:2px solid rgba(255,255,255,.75);border-radius:4px;transform:rotate(-6deg)}
+.kphoto.box::before{content:"";position:absolute;left:44px;top:8px;width:3px;height:52px;background:rgba(80,50,20,.55);transform:rotate(28deg)}
+.kphoto.pal{background:linear-gradient(135deg,#C9D3DD,#8FA1B3)}
+.kline{display:block}
+.kline b{font-weight:700}
+.kline.r{color:#C0121C;font-weight:700}
+.bx .ui.kkui>div.kk{padding:0;background:none;border:1px solid #C9D6E2;border-bottom:0}

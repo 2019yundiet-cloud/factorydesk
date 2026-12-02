@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/kakao_profile.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/site.css?v=4">
+<link rel="stylesheet" href="css/site.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -154,45 +154,63 @@
         <div class="u-row"><span>포장재 B</span><span class="bar2"><i style="width:46%"></i></span><span class="u-chip y">12/9 발주</span></div>
         <div class="u-row"><span>소스 C</span><span class="bar2"><i style="width:78%"></i></span><span class="u-chip g">여유</span></div>
         <div class="u-row"><span>라벨 D</span><span class="bar2"><i style="width:64%"></i></span><span class="u-chip g">여유</span></div>
+        <div class="u-row"><span>박스 E</span><span class="bar2"><i class="lo" style="width:24%"></i></span><span class="u-chip r">내일 발주</span></div>
+        <div class="u-row"><span>소스 F</span><span class="bar2"><i style="width:55%"></i></span><span class="u-chip n">입고 예정 12/5</span></div>
+        <div class="u-row"><span>원료 G</span><span class="bar2"><i style="width:70%"></i></span><span class="u-chip g">여유</span></div>
       </div></div>
     </div>
     <div class="bx rv">
       <span class="tag">CS</span>
       <h3>고객 문의, 평일 10~17시</h3>
-      <p>채팅·DM 답변, 클레임 기록과 재발 방지.</p>
-      <div class="ui"><div class="u-chat">
-        <span>배송이 언제 오나요?</span>
-        <span class="me">오늘 출고되어 내일 도착 예정입니다. 송장번호 보내 드릴게요.</span>
-        <span>감사합니다!</span>
+      <p>카카오 채널·판매처 문의와 DM에 대표님 회사 이름으로 답합니다.</p>
+      <div class="ui kkui"><div class="kk">
+        <div class="kh"><span>고객 상담 · 카카오 채널</span><small>오늘</small></div>
+        <div class="kb">
+          <div class="km"><span class="kav" style="background:#8B95A1">고</span><div><span class="kn">고객</span><div style="display:flex;gap:6px;align-items:flex-end"><div class="kbub">오늘 주문하면 언제 받아요?</div><span class="kt">11:02</span></div></div></div>
+          <div class="km me"><span class="kt">11:04</span><div class="kbub">오늘 오후 3시 전 주문은 당일 출고돼 내일 받으세요 :)</div></div>
+          <div class="km"><span class="kav" style="background:#8B95A1">고</span><div><span class="kn">고객</span><div style="display:flex;gap:6px;align-items:flex-end"><div class="kbub">받으면 냉동 보관하면 되나요?</div><span class="kt">11:05</span></div></div></div>
+          <div class="km me"><span class="kt">11:06</span><div class="kbub">네, 받으시는 대로 냉동 보관해 주세요.</div></div>
+        </div>
       </div></div>
     </div>
     <div class="bx rv">
       <span class="tag">MD · 물류·입고</span>
-      <h3>입고 수량, 세 숫자로 대조</h3>
-      <p>발주·명세서·실입고가 다르면 바로 잡습니다.</p>
-      <div class="ui"><div>
-        <table class="u-tbl"><thead><tr><th>품목</th><th>발주</th><th>명세서</th><th>입고</th></tr></thead>
-        <tbody><tr><td>원료 A</td><td>500</td><td>500</td><td>500</td></tr><tr><td>포장재 B</td><td>10,000</td><td>10,000</td><td class="x">9,600</td></tr></tbody></table>
+      <h3>명세서부터 입고 전표까지</h3>
+      <p>거래처 명세서를 받아 물류센터 입고와 대조하고 전표를 등록합니다.</p>
+      <div class="ui kkui"><div class="kk">
+        <div class="kh"><span>물류센터 단톡방</span><small>12/3(목)</small></div>
+        <div class="kb">
+          <div class="km me"><span class="kt">11:02</span><div class="kbub">오늘 ○○상사 입고분 거래명세서 공유드립니다.<div class="kfile" style="margin-top:6px"><i class="">PDF</i><div><b>거래명세서_1203.pdf</b><small>원료 A 500kg · 포장재 B 10,000장</small></div></div></div></div>
+          <div class="km"><span class="kav" style="background:#6B7280">물</span><div><span class="kn">물류센터</span><div style="display:flex;gap:6px;align-items:flex-end"><div class="kbub"><div class="kphoto pal" style="margin-bottom:5px"></div>원료 A 500kg, 포장재 B 9,600장 입고했습니다.</div><span class="kt">13:40</span></div></div></div>
+          <div class="km me"><span class="kt">14:05</span><div class="kbub"><span class="kline r">포장재 B 400장 차이 → 거래처에 확인 요청</span><span class="kline">입고 전표 등록 완료 (전표 261203)</span></div></div>
+        </div>
       </div></div>
     </div>
     <div class="bx rv">
       <span class="tag">CS · 출고·사고</span>
-      <h3>오배송·파손은 당일 접수</h3>
-      <p>출고 등록, 송장 확인, 재발송·배송지 변경.</p>
-      <div class="ui"><div>
-        <div class="u-row"><span>출고 등록</span><span></span><span class="u-chip g">끝남</span></div>
-        <div class="u-row"><span>송장 확인</span><span></span><span class="u-chip g">끝남</span></div>
-        <div class="u-row"><span>오배송 1건</span><span></span><span class="u-chip y">재발송 접수</span></div>
+      <h3>파손·오배송, 당일 재출고</h3>
+      <p>사진 확인 → 재출고 등록 → 송장 안내까지 하루 안에.</p>
+      <div class="ui kkui"><div class="kk">
+        <div class="kh"><span>고객 상담 · 카카오 채널</span><small>12/3(목)</small></div>
+        <div class="kb">
+          <div class="km"><span class="kav" style="background:#8B95A1">고</span><div><span class="kn">고객</span><div style="display:flex;gap:6px;align-items:flex-end"><div class="kbub"><div class="kphoto box" style="margin-bottom:5px"></div>상자가 찢어져서 왔어요ㅠ</div><span class="kt">10:12</span></div></div></div>
+          <div class="km me"><span class="kt">10:20</span><div class="kbub">고객님, 불편 드려 죄송합니다. 사진 확인했고 오늘 새 상품으로 다시 보내 드릴게요.</div></div>
+          <div class="km me"><span class="kt">14:30</span><div class="kbub"><span class="kline"><b>재출고 등록 완료</b></span><span class="kline">송장번호 6012-****-7890 · 내일 도착</span></div></div>
+          <div class="km"><span class="kav" style="background:#8B95A1">고</span><div><span class="kn">고객</span><div style="display:flex;gap:6px;align-items:flex-end"><div class="kbub">빨리 처리해 주셔서 감사해요!</div><span class="kt">14:41</span></div></div></div>
+        </div>
       </div></div>
     </div>
     <div class="bx rv">
       <span class="tag">경리</span>
-      <h3>결제일을 놓치지 않습니다</h3>
-      <p>세금계산서 발행, 결제 예정일·금액 관리.</p>
-      <div class="ui"><div class="u-cal" aria-hidden="true">
-        <span class="h">월</span><span class="h">화</span><span class="h">수</span><span class="h">목</span><span class="h">금</span><span class="h">토</span><span class="h">일</span>
-        <span>7</span><span>8</span><span class="d">9</span><span>10</span><span class="d">11</span><span>12</span><span>13</span>
-        <span>14</span><span class="t">15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+      <h3>결제일마다 명세서·계좌까지</h3>
+      <p>언제 어디에 얼마를 낼지, 입고 내역과 명세서·계좌를 함께 보고합니다.</p>
+      <div class="ui kkui"><div class="kk">
+        <div class="kh"><span>대표님 보고방</span><small>12/7(월)</small></div>
+        <div class="kb">
+          <div class="km me"><span class="kt">09:00</span><div class="kbub"><span class="kline"><b>[이번 주 결제 예정]</b></span><span class="kline">12/9(수) ○○상사 3,520,000원</span><span class="kline">12/11(금) △△포장 1,180,000원</span></div></div>
+          <div class="km me"><span class="kt">09:01</span><div class="kbub"><span class="kline">○○상사 · 12/3 입고분</span><span class="kline">원료 A 500kg · 포장재 B 9,600장</span><div style="display:grid;gap:5px;margin-top:6px"><div class="kfile"><i class="">PDF</i><div><b>거래명세서_1203.pdf</b><small>공급가 3,200,000 · 부가세 320,000</small></div></div><div class="kfile"><i class="bk">계좌</i><div><b>기업 ***-***-1204</b><small>예금주 ○○상사</small></div></div></div></div></div>
+          <div class="km"><span class="kav" style="background:#0E0F12">대</span><div><span class="kn">대표님</span><div style="display:flex;gap:6px;align-items:flex-end"><div class="kbub">확인. 9일에 보낼게요</div><span class="kt">09:15</span></div></div></div>
+        </div>
       </div></div>
     </div>
     <div class="bx w2 rv">
