@@ -692,3 +692,15 @@ html.js .rv.in{opacity:1;transform:none}
 @media (min-width:861px){.costwrap{grid-template-columns:1.45fr 1fr}}
 .save .eq b{margin-top:2px}
 @media (max-width:600px){.ctbl{padding:18px 14px}.cost-t{font-size:14px}.cost-t td{padding:10px 3px}.cost-t td:first-child{width:42%}.cost-t th{padding-left:3px;padding-right:3px}.cin input{width:66px}.cost-t tr.sv td{font-size:16px}}
+
+/* 공감 문구 — 12/2 대표 「업무 익숙해질 때쯤 퇴사하는 일 한 번쯤 겪어 보셨죠?」 */
+.worry{margin-top:18px;background:var(--ink);color:#fff;border-radius:22px;padding:36px 32px}
+.worry .wq{font-size:clamp(22px,2.6vw,30px);font-weight:800}
+.worry .wg{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.worry .wg div{background:#1B1D22;border:1px solid #2A2D34;border-radius:16px;padding:20px}
+.worry .wg b{display:block;font-size:17px;color:#fff}
+.worry .wg span{display:block;font-size:14.5px;color:#A3A7AF;margin-top:6px}
+.worry .wa{margin-top:22px;padding-top:20px;border-top:1px solid #2A2D34;color:#C9CCD3;font-size:17px}
+.worry .wa b{color:#FF5A63}
+@media (max-width:860px){.worry .wg{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.worry{padding:26px 18px}.worry .wg{grid-template-columns:1fr}}
