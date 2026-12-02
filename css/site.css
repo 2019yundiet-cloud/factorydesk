@@ -666,3 +666,29 @@ html.js .rv.in{opacity:1;transform:none}
 .kline b{font-weight:700}
 .kline.r{color:#C0121C;font-weight:700}
 .bx .ui.kkui>div.kk{padding:0;background:none;border:1px solid #C9D6E2;border-bottom:0}
+
+/* 비용 항목별 표 — 12/2 대표 「1명당 급여·식대·4대보험·퇴직금·집기·명절 상여 × 3명, 얼마 아끼는지 표로」 */
+.ctbl{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 26px}
+.cin{display:flex;flex-wrap:wrap;gap:10px 16px;padding-bottom:18px;margin-bottom:6px;border-bottom:1px solid var(--line);font-size:14px;color:var(--sub)}
+.cin label{display:flex;align-items:center;gap:6px}
+.cin input{width:76px;padding:7px 9px;font-size:14px}
+.cin select{padding:7px 9px;font-size:14px}
+.cost-t{width:100%;border-collapse:collapse;font-size:16px}
+.cost-t th{font-size:13px;color:var(--mute);font-weight:700;text-align:right;padding:12px 6px 8px}
+.cost-t th:first-child{text-align:left}
+.cost-t th.rn{color:var(--ink)}
+.cost-t td{padding:11px 6px;border-top:1px solid var(--soft2);text-align:right;white-space:nowrap}
+.cost-t td:first-child{text-align:left;white-space:normal;font-weight:600}
+.cost-t td small{display:block;font-size:12.5px;color:var(--mute);font-weight:500}
+.cost-t td:last-child{font-weight:700}
+.cost-t tfoot td{border-top:0}
+.cost-t tr.tot td{border-top:2px solid var(--ink);font-weight:800;font-size:17px;padding-top:14px}
+.cost-t tr.us td{background:#FFF5F5;font-weight:800;color:var(--red)}
+.cost-t tr.us td:first-child{border-radius:10px 0 0 10px}.cost-t tr.us td:last-child{border-radius:0 10px 10px 0}
+.cost-t tr.us small{color:#B4535A}
+.cost-t tr.sv td{font-weight:800;font-size:19px;padding-top:14px}
+.cost-t tr.sv td:last-child{color:var(--ok)}
+.cost-t td.na{color:var(--mute);font-weight:500}
+@media (min-width:861px){.costwrap{grid-template-columns:1.45fr 1fr}}
+.save .eq b{margin-top:2px}
+@media (max-width:600px){.ctbl{padding:18px 14px}.cost-t{font-size:14px}.cost-t td{padding:10px 3px}.cost-t td:first-child{width:42%}.cost-t th{padding-left:3px;padding-right:3px}.cin input{width:66px}.cost-t tr.sv td{font-size:16px}}

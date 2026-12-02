@@ -35,22 +35,30 @@
     boxes.forEach(function(b){b.addEventListener('change',dg)});dg();
   }
 
-  // 인건비 비교
+  // 인건비 비교(항목별 표)
   if($('n')){
     var R=0.0475+0.03595+0.004724+0.0115+0.010,EQ=150;
     var val=function(id,d){var v=parseFloat($(id).value);return isFinite(v)&&v>=0?v:d};
+    var put=function(id,v){var e=$(id);if(e)e.textContent=won(v)};
+    var all=function(cls,t){document.querySelectorAll('.'+cls).forEach(function(e){e.textContent=t})};
     var calc=function(){
-      var n=val('n',3),sal=val('sal',2800),meal=val('meal',20),plan=val('plan',2900);
-      var s=sal*n,m=meal*12*n,ins=sal*R*n,sev=sal/12*n,eq=EQ*n,t=s+m+ins+sev+eq,save=t-plan;
-      $('b-n').textContent=n;$('b-them').textContent=won(t);$('b-us').textContent=won(plan);
-      $('b-plan').textContent=plan===2900?'연간 구독 · VAT 별도':'월 구독 × 12개월 · VAT 별도';
-      $('b-us').style.width=Math.max(18,Math.min(100,plan/t*100))+'%';
+      var n=val('n',3),sal=val('sal',2800),meal=val('meal',20),bon=val('bon',60),plan=val('plan',2900);
+      var p={sal:sal,meal:meal*12,ins:sal*R,sev:sal/12,eq:EQ,bon:bon};
+      var one=0;for(var k in p){one+=p[k];put('c-'+k+'1',p[k]);put('c-'+k+'N',p[k]*n)}
+      var t=one*n,save=t-plan;
+      put('c-tot1',one);put('c-totN',t);put('c-us',plan);
+      $('c-save').textContent=save>0?won(save):'차이 없음';
+      $('h-n').textContent=n;all('js-n',n);
+      $('c-meal-b').textContent='월 '+meal+'만 원 × 12개월';
+      $('c-plan-b').textContent=(plan===2900?'연간 구독':'월 구독 × 12개월')+' · VAT 별도 · '+n+'명분 업무를 한 번에';
       $('s-year').textContent=save>0?won(save):'비용 차이 없음';
       $('s-month').textContent=save>0?'한 달 약 '+won(save/12):'';
+      $('s-them').textContent=won(t);$('s-us').textContent=won(plan);
       $('e-rev').textContent=save>0?won(save/0.1):'—';
-      $('parts').innerHTML='<span>연봉 <b>'+won(s)+'</b></span><span>식대 <b>'+won(m)+'</b></span><span>4대보험 회사 부담 <b>'+won(ins)+'</b></span><span>퇴직금 <b>'+won(sev)+'</b></span><span>사무집기 <b>'+won(eq)+'</b></span>';
+      var t3=one*3;all('js-them3',won(t3));
+      all('js-save-man',Math.round(t3-2900).toLocaleString('ko-KR'));
     };
-    ['n','sal','meal','plan'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});calc();
+    ['n','sal','meal','bon','plan'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});calc();
   }
 
   // 템플릿 분류
