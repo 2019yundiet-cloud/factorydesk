@@ -704,3 +704,51 @@ html.js .rv.in{opacity:1;transform:none}
 .worry .wa b{color:#FF5A63}
 @media (max-width:860px){.worry .wg{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.worry{padding:26px 18px}.worry .wg{grid-template-columns:1fr}}
+
+/* 거래처 미팅 크게 — 12/2 대표 「크게 만들자, 강조」 */
+.meet2{margin-top:20px;display:grid;grid-template-columns:1.5fr 1fr;gap:0;border-radius:26px;overflow:hidden;background:linear-gradient(135deg,#E0202C,#B9141F);color:#fff;box-shadow:0 24px 60px rgba(224,32,44,.25)}
+.meet2 .mt{padding:44px 40px}
+.meet2 h3{font-size:clamp(26px,3vw,38px);font-weight:800;letter-spacing:-.04em}
+.meet2 .mt>p{color:#FFE3E5;font-size:17px;margin-top:14px;max-width:46ch}
+.meet2 ol{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.meet2 li{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:12px 14px;font-size:15px;font-weight:600}
+.meet2 li b{width:24px;height:24px;border-radius:7px;background:#fff;color:var(--red);display:grid;place-items:center;font-size:13px;flex-shrink:0}
+.meet2 .mp{background:rgba(0,0,0,.18);padding:44px 36px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.meet2 .mp span{font-size:15px;color:#FFD1D4;font-weight:700}
+.meet2 .mp strong{font-size:clamp(40px,4.6vw,56px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.meet2 .mp small{color:#FFE3E5;font-size:14px}
+.meet2 .mp .btn{margin-top:20px;align-self:flex-start;color:var(--red)}
+
+/* 고객 사례 */
+.case1{display:grid;grid-template-columns:1.5fr 1fr;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.case1 .cl{padding:40px}
+.ctag{display:inline-block;font-size:13px;font-weight:800;color:var(--red);background:var(--red-soft);border-radius:999px;padding:5px 12px}
+.ctag.ex{color:#555;background:var(--soft2)}
+.case1 h3{font-size:clamp(24px,2.8vw,34px);font-weight:800;letter-spacing:-.04em;margin-top:16px}
+.ba{display:grid;gap:10px;margin-top:24px}
+.ba div{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.ba .k{width:40px;height:40px;border-radius:12px;background:var(--soft2);color:#555;display:grid;place-items:center;font-weight:800}
+.ba .k.a{background:var(--red);color:#fff}
+.ba p{font-size:16px;color:#33363D;padding-top:8px}
+.case1 .why{margin-top:22px;padding:16px 18px;border-radius:14px;background:var(--ok-soft);color:#1D4F33;font-size:15.5px}
+.case1 .why b{display:block;color:var(--ok);margin-bottom:2px}
+.case1 .cr{background:var(--ink);color:#fff;padding:36px 32px;display:grid;align-content:center;gap:22px}
+.met b{display:block;font-size:clamp(32px,3.6vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1.1}
+.met b em{font-style:normal;color:#FF5A63;font-size:.6em;margin-left:2px}
+.met span{color:#A3A7AF;font-size:15px}
+.case2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.cs{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--bg2)}
+.cs h3{font-size:21px;margin-top:14px}
+.cs ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.cs li{display:grid;grid-template-columns:64px 1fr;gap:8px;font-size:15px;color:#33363D}
+.cs li b{color:var(--mute);font-size:13.5px;padding-top:1px}
+@media (max-width:860px){
+  .meet2,.case1{grid-template-columns:1fr}
+  .case2{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .meet2 .mt,.meet2 .mp{padding:30px 22px}
+  .meet2 ol{grid-template-columns:1fr}
+  .case1 .cl{padding:26px 20px}.case1 .cr{padding:28px 22px}
+  .cs{padding:24px 20px}
+}
