@@ -762,3 +762,9 @@ html.js .rv.in{opacity:1;transform:none}
 .cno.ex i{background:linear-gradient(90deg,var(--ink),transparent);opacity:.25}
 .eno{display:inline-block;font-size:20px;font-weight:900;letter-spacing:-.02em;color:var(--ink)}
 .eno::after{content:"예시";margin-left:8px;vertical-align:middle;font-size:12px;font-weight:800;color:#666;background:var(--soft2);border-radius:999px;padding:3px 9px}
+.case2{margin-top:40px;gap:28px 16px}
+.cwrap{display:flex;flex-direction:column}
+.cwrap .cno{margin:0 0 12px}
+.cwrap .cs{flex:1}
+.cs .ctag{margin-bottom:2px}
+.cs li{grid-template-columns:72px 1fr}
